@@ -32,7 +32,7 @@ git branch -M main
 
 # 5) 拉取远程 README 合并
 echo "==> 拉取远程 main 分支并合并（允许不相关历史）"
-git pull origin main --allow-unrelated-histories --no-rebase -m "merge: 合并远程 README" || {
+git pull origin main --allow-unrelated-histories --no-rebase --no-edit || {
     echo ""
     echo "❌ 合并失败，可能是冲突。请手动处理："
     echo "   1. git status 查看冲突文件"
